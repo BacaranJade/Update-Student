@@ -24,13 +24,14 @@ class StudentService
     }
 
     // delete student
-    public function delete($id)
-    {
+    public function delete($id) {
+    
         return $this->studentRepository->deleteStudent($id);
     }
 
-    public function update($id, array $data)
-{
+    public function update($id, array $data) {
+
         return $this->studentRepository->updateStudent($id, $data);
 }
+
 }

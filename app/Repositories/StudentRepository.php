@@ -20,16 +20,16 @@ class StudentRepository
     }
 
     //    delete this student
-    public function deleteStudent($id)
-    {
+    public function deleteStudent($id) {
+    
         $student = Students::findOrFail($id);
 
         return $student->delete();
     }
 
     // update student - to do
-    public function updateStudent($id, $data)
-{
+    public function updateStudent($id, $data) {
+
          $student = Students::findOrFail($id);
 
         $student->update($data);

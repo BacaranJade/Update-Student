@@ -26,16 +26,15 @@ class StudentController
     }
 
     // update to do
-    public function update(Request $request, $id)
-{
+    public function update(Request $request, $id) {
     try {
         $student = $this->studentService->update($id, $request->all());
 
         return response()->json([
             'message' => 'Student updated successfully',
             'data' => $student
-        ]);
-    } catch (\Exception $e) {
+        ]);}
+    catch (\Exception $e) {
         return response()->json([
             'error' => $e->getMessage()
         ], 400);
